@@ -1,0 +1,18 @@
+{
+  "name": "Boss Is Coming",
+  "short_name": "Boss Game",
+  "description": "A 30-second workplace survival game for TikTok challenges.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f7e7d3",
+  "theme_color": "#168c7f",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
